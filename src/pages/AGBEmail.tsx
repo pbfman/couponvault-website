@@ -32,7 +32,7 @@ const AGBEmail: React.FC = () => {
           E-Mail-Feature: Nutzungsbedingungen / E-Mail Feature: Terms of Use
         </Typography>
         <Typography variant="caption" sx={{ color: 'rgba(230, 225, 229, 0.5)', mb: 4, display: 'block' }}>
-          Zuletzt aktualisiert: 04.02.2026
+          Zuletzt aktualisiert: 13.12.2026
         </Typography>
 
         <Box sx={{ mb: 6, color: 'text.secondary' }}>
@@ -109,7 +109,7 @@ const AGBEmail: React.FC = () => {
           </Typography>
           <Typography paragraph>
             <strong>2.1 KI-Anbieter:</strong> Für die E-Mail-Analyse setzen wir Google Gemini AI ein. Die Verarbeitung erfolgt über die 
-            API-Schnittstelle von Google.
+            API-Schnittstelle von Google Cloud (Vertex AI) und ausschließlich in Rechenzentren innerhalb der Europäischen Union.
           </Typography>
           <Typography paragraph>
             <strong>2.2 Datenminimierung:</strong> Vor der Übermittlung an die KI werden personenbezogene Daten soweit technisch möglich 
@@ -342,7 +342,7 @@ const AGBEmail: React.FC = () => {
           </Typography>
           <Typography paragraph>
             <strong>2.1 AI Provider:</strong> We use Google Gemini AI for e-mail analysis. Processing is performed through 
-            Google's API interface.
+            Google Cloud's API interface (Vertex AI) and exclusively in data centers within the European Union.
           </Typography>
           <Typography paragraph>
             <strong>2.2 Data Minimization:</strong> Before transmission to the AI, personal data is automatically removed or 
