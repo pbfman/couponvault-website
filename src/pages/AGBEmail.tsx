@@ -230,7 +230,7 @@ const AGBEmail: React.FC = () => {
             9. Änderungen dieser Nutzungsbedingungen
           </Typography>
           <Typography paragraph>
-            Der Anbieter informiert bestehende Nutzer mindestens 30 Tage vor dem Inkrafttreten in der App oder per E-Mail über Änderungen dieser Nutzungsbedingungen. Gegenüber bestehenden Nutzern werden Änderungen nur wirksam, wenn diese ausdrücklich zustimmen. Schweigen oder die bloße Weiternutzung gelten nicht als Zustimmung; ohne Zustimmung gilt die bisherige Fassung weiter.
+            Es gilt die Fassung, der der Nutzer zuletzt zugestimmt hat. Eine geänderte Fassung gilt für bestehende Nutzer erst, wenn sie ihr zustimmen.
           </Typography>
           <Typography paragraph>
             Änderungen, die ausschließlich zugunsten der Nutzer wirken, gelten sofort.
@@ -460,7 +460,7 @@ const AGBEmail: React.FC = () => {
             9. Changes to These Terms of Use
           </Typography>
           <Typography paragraph>
-            The provider informs existing users of changes to these terms of use in the app or by e-mail at least 30 days before they take effect. For existing users, changes only take effect if they expressly agree. Silence or mere continued use does not constitute consent; without consent, the previous version continues to apply.
+            The version to which the user last agreed applies. An amended version only applies to existing users once they agree to it.
           </Typography>
           <Typography paragraph>
             Changes that are exclusively to the benefit of users apply immediately.
