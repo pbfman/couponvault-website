@@ -32,7 +32,7 @@ const AGBEmail: React.FC = () => {
           E-Mail-Feature: Nutzungsbedingungen / E-Mail Feature: Terms of Use
         </Typography>
         <Typography variant="caption" sx={{ color: 'rgba(230, 225, 229, 0.5)', mb: 4, display: 'block' }}>
-          Zuletzt aktualisiert: 13.12.2026
+          Zuletzt aktualisiert: 30.12.2026
         </Typography>
 
         <Box sx={{ mb: 6, color: 'text.secondary' }}>
@@ -135,8 +135,8 @@ const AGBEmail: React.FC = () => {
             ohne dass eine Analyse oder Gutschein-Extraktion durchgeführt wird.
           </Typography>
           <Typography paragraph>
-            <strong>3.3 Verbrauchte Credits:</strong> Einmal verbrauchte AI Credits können nicht erstattet werden, auch wenn die 
-            Gutschein-Erkennung nicht den Erwartungen entspricht oder fehlerhaft ist.
+            <strong>3.3 Verbrauchte Credits:</strong> Verbrauchte AI Credits werden nicht erstattet, soweit kein gesetzlicher Anspruch
+            besteht. Die gesetzlichen Rechte bei Mängeln digitaler Produkte (§§ 327 ff. BGB) bleiben unberührt.
           </Typography>
 
           <Typography variant="h6" sx={{ color: 'white', mt: 2, mb: 1 }}>
@@ -170,9 +170,8 @@ const AGBEmail: React.FC = () => {
             <li>Politische oder religiöse Überzeugungen</li>
           </ul>
           <Typography paragraph>
-            <strong>5.2 Eigenverantwortung:</strong> Obwohl technische Maßnahmen zur Datenminimierung getroffen werden, liegt die 
-            Verantwortung für den Inhalt der gesendeten E-Mails beim Nutzer. Der Anbieter übernimmt keine Haftung für die 
-            versehentliche Übermittlung sensibler Informationen durch den Nutzer.
+            <strong>5.2 Eigenverantwortung:</strong> Obwohl technische Maßnahmen zur Datenminimierung getroffen werden, ist der Nutzer
+            für den Inhalt der E-Mails verantwortlich, die er an die Adresse sendet oder weiterleitet. Für die Haftung gilt Abschnitt 6.
           </Typography>
           <Typography paragraph>
             <strong>5.3 Zweckbindung:</strong> Die E-Mail-Adresse darf ausschließlich zum Empfang von Gutscheinen und verwandten 
@@ -180,24 +179,22 @@ const AGBEmail: React.FC = () => {
           </Typography>
 
           <Typography variant="h6" sx={{ color: 'white', mt: 2, mb: 1 }}>
-            6. Haftungsausschluss und Gewährleistung
+            6. Haftung und Gewährleistung
           </Typography>
           <Typography paragraph>
-            <strong>6.1 Keine Garantie für Genauigkeit:</strong> Die KI-gestützte Analyse erfolgt nach bestem Wissen und Gewissen, 
-            jedoch kann keine Garantie für die vollständige Richtigkeit oder Vollständigkeit der extrahierten Daten übernommen werden. 
-            Der Nutzer ist verpflichtet, extrahierte Gutscheindaten selbst zu überprüfen.
+            <strong>6.1 Genauigkeit:</strong> Die KI kann Gutscheindaten falsch oder unvollständig erkennen. Der Nutzer sollte extrahierte Daten deshalb selbst überprüfen und wichtige Gutscheine auch anderweitig sichern.
           </Typography>
           <Typography paragraph>
-            <strong>6.2 Keine Haftung für Datenverlust:</strong> Der Anbieter haftet nicht für den Verlust von E-Mails durch 
-            technische Fehler, Serverausfälle oder andere Umstände. Es wird empfohlen, wichtige Gutscheine auch anderweitig zu sichern.
+            <strong>6.2 Haftung:</strong> Der Anbieter haftet unbeschränkt bei Vorsatz und grober Fahrlässigkeit, bei der Verletzung von Leben, Körper oder Gesundheit sowie nach dem Produkthaftungsgesetz.
           </Typography>
           <Typography paragraph>
-            <strong>6.3 Keine Haftung für Drittanbieter:</strong> Der Anbieter haftet nicht für die Datenverarbeitungspraktiken 
-            von Google (Gemini AI) oder anderen involvierten Dritten, soweit gesetzlich zulässig.
+            Bei einfacher Fahrlässigkeit haftet der Anbieter im Übrigen nur, wenn er eine wesentliche Vertragspflicht verletzt. Das ist eine Pflicht, deren Erfüllung die ordnungsgemäße Durchführung des Vertrags überhaupt erst ermöglicht und auf deren Einhaltung der Nutzer regelmäßig vertrauen darf. In diesem Fall ist die Haftung auf den vertragstypischen, vorhersehbaren Schaden begrenzt. Darüber hinaus ist die Haftung bei einfacher Fahrlässigkeit ausgeschlossen.
           </Typography>
           <Typography paragraph>
-            <strong>6.4 Verfügbarkeit:</strong> Das E-Mail-Feature wird ohne Gewähr für ununterbrochene Verfügbarkeit bereitgestellt. 
-            Wartungsarbeiten, technische Störungen oder Änderungen am Service können jederzeit erfolgen.
+            <strong>6.3 Google:</strong> Google verarbeitet die Daten im Auftrag des Anbieters. Die Rechte des Nutzers nach der DSGVO bleiben unberührt.
+          </Typography>
+          <Typography paragraph>
+            <strong>6.4 Verfügbarkeit:</strong> Eine ununterbrochene Verfügbarkeit des E-Mail-Features kann nicht zugesichert werden. Wartungsarbeiten oder technische Störungen können zu Unterbrechungen führen. Die gesetzlichen Rechte bei Mängeln bleiben unberührt.
           </Typography>
 
           <Typography variant="h6" sx={{ color: 'white', mt: 2, mb: 1 }}>
@@ -233,9 +230,10 @@ const AGBEmail: React.FC = () => {
             9. Änderungen dieser Nutzungsbedingungen
           </Typography>
           <Typography paragraph>
-            Der Anbieter behält sich das Recht vor, diese speziellen Nutzungsbedingungen für das E-Mail-Feature jederzeit zu ändern. 
-            Änderungen werden in der App veröffentlicht. Die fortgesetzte Nutzung des E-Mail-Features nach Änderungen gilt als 
-            Zustimmung zu den aktualisierten Bedingungen.
+            Der Anbieter informiert bestehende Nutzer mindestens 30 Tage vor dem Inkrafttreten in der App oder per E-Mail über Änderungen dieser Nutzungsbedingungen. Gegenüber bestehenden Nutzern werden Änderungen nur wirksam, wenn diese ausdrücklich zustimmen. Schweigen oder die bloße Weiternutzung gelten nicht als Zustimmung; ohne Zustimmung gilt die bisherige Fassung weiter.
+          </Typography>
+          <Typography paragraph>
+            Änderungen, die ausschließlich zugunsten der Nutzer wirken, gelten sofort.
           </Typography>
 
           <Typography variant="h6" sx={{ color: 'white', mt: 2, mb: 1 }}>
@@ -368,8 +366,8 @@ const AGBEmail: React.FC = () => {
             analysis or coupon extraction being performed.
           </Typography>
           <Typography paragraph>
-            <strong>3.3 Consumed Credits:</strong> Once consumed, AI Credits cannot be refunded, even if the coupon recognition 
-            does not meet expectations or is faulty.
+            <strong>3.3 Consumed Credits:</strong> Consumed AI Credits are not refunded unless there is a statutory claim. The statutory
+            rights in case of defects of digital products (Sections 327 et seq. of the German Civil Code) remain unaffected.
           </Typography>
 
           <Typography variant="h6" sx={{ color: 'white', mt: 2, mb: 1 }}>
@@ -403,9 +401,8 @@ const AGBEmail: React.FC = () => {
             <li>Political or religious beliefs</li>
           </ul>
           <Typography paragraph>
-            <strong>5.2 Personal Responsibility:</strong> Although technical measures for data minimization are implemented, 
-            the responsibility for the content of sent e-mails lies with the user. The provider assumes no liability for the 
-            accidental transmission of sensitive information by the user.
+            <strong>5.2 Personal Responsibility:</strong> Although technical measures for data minimization are implemented, the user is
+            responsible for the content of the e-mails they send or forward to the address. Section 6 applies to liability.
           </Typography>
           <Typography paragraph>
             <strong>5.3 Purpose Limitation:</strong> The e-mail address may only be used for receiving coupons and related 
@@ -413,24 +410,22 @@ const AGBEmail: React.FC = () => {
           </Typography>
 
           <Typography variant="h6" sx={{ color: 'white', mt: 2, mb: 1 }}>
-            6. Disclaimer and Warranty
+            6. Liability and Warranty
           </Typography>
           <Typography paragraph>
-            <strong>6.1 No Guarantee of Accuracy:</strong> AI-supported analysis is performed to the best of our knowledge, 
-            but no guarantee can be given for the complete accuracy or completeness of extracted data. Users are obliged to 
-            verify extracted coupon data themselves.
+            <strong>6.1 Accuracy:</strong> The AI may detect coupon data incorrectly or incompletely. Users should therefore check extracted data themselves and keep important coupons elsewhere as well.
           </Typography>
           <Typography paragraph>
-            <strong>6.2 No Liability for Data Loss:</strong> The provider is not liable for the loss of e-mails due to 
-            technical errors, server failures, or other circumstances. It is recommended to secure important coupons elsewhere.
+            <strong>6.2 Liability:</strong> The provider is liable without limitation for intent and gross negligence, for injury to life, body or health, and under the German Product Liability Act (Produkthaftungsgesetz).
           </Typography>
           <Typography paragraph>
-            <strong>6.3 No Liability for Third Parties:</strong> The provider is not liable for the data processing practices 
-            of Google (Gemini AI) or other involved third parties, to the extent legally permissible.
+            In cases of simple negligence, the provider is otherwise only liable for the breach of an essential contractual obligation, meaning an obligation whose fulfilment makes the proper performance of the contract possible in the first place and on which the user may regularly rely. In that case, liability is limited to the foreseeable damage typical for this type of contract. Beyond that, liability for simple negligence is excluded.
           </Typography>
           <Typography paragraph>
-            <strong>6.4 Availability:</strong> The e-mail feature is provided without guarantee of uninterrupted availability. 
-            Maintenance work, technical disruptions, or service changes may occur at any time.
+            <strong>6.3 Google:</strong> Google processes the data on behalf of the provider. The user's rights under the GDPR remain unaffected.
+          </Typography>
+          <Typography paragraph>
+            <strong>6.4 Availability:</strong> Uninterrupted availability of the e-mail feature cannot be guaranteed. Maintenance work or technical disruptions may cause interruptions. The statutory rights in case of defects remain unaffected.
           </Typography>
 
           <Typography variant="h6" sx={{ color: 'white', mt: 2, mb: 1 }}>
@@ -465,9 +460,10 @@ const AGBEmail: React.FC = () => {
             9. Changes to These Terms of Use
           </Typography>
           <Typography paragraph>
-            The provider reserves the right to change these special terms of use for the e-mail feature at any time. Changes 
-            will be published in the app. Continued use of the e-mail feature after changes constitutes agreement to the 
-            updated terms.
+            The provider informs existing users of changes to these terms of use in the app or by e-mail at least 30 days before they take effect. For existing users, changes only take effect if they expressly agree. Silence or mere continued use does not constitute consent; without consent, the previous version continues to apply.
+          </Typography>
+          <Typography paragraph>
+            Changes that are exclusively to the benefit of users apply immediately.
           </Typography>
 
           <Typography variant="h6" sx={{ color: 'white', mt: 2, mb: 1 }}>

@@ -32,7 +32,7 @@ const AGB: React.FC = () => {
           AGB & Nutzungsbedingungen / Terms & Conditions
         </Typography>
         <Typography variant="caption" sx={{ color: 'rgba(230, 225, 229, 0.5)', mb: 4, display: 'block' }}>
-          Zuletzt aktualisiert: 20.12.2025
+          Zuletzt aktualisiert: 30.12.2026
         </Typography>
 
         <Box sx={{ mb: 6, color: 'text.secondary' }}>
@@ -77,7 +77,7 @@ const AGB: React.FC = () => {
                         💎 KI & Credits
                     </Typography>
                     <Typography variant="body2" sx={{ color: 'text.secondary' }}>
-                        KI-Analyse kostet Credits (In-App-Kauf). Einmal verbrauchte Credits können nicht erstattet werden.
+                        KI-Analyse kostet Credits (In-App-Kauf). Verbrauchte Credits werden nicht erstattet, deine gesetzlichen Rechte bei Mängeln bleiben.
                     </Typography>
                 </Box>
                 <Box>
@@ -93,7 +93,7 @@ const AGB: React.FC = () => {
                         ⚠️ Wichtig zur Haftung
                     </Typography>
                     <Typography variant="body2" sx={{ color: 'text.secondary' }}>
-                        Die KI ist schlau, aber nicht perfekt. Bitte prüfe erkannte Daten (z.B. Ablaufdatum) immer selbst, bevor du an der Kasse stehst. Wir übernehmen keine Garantie für die Richtigkeit.
+                        Die KI ist schlau, aber nicht perfekt. Bitte prüfe erkannte Daten (z.B. Ablaufdatum) immer selbst, bevor du an der Kasse stehst.
                     </Typography>
                 </Box>
             </Box>
@@ -125,7 +125,10 @@ const AGB: React.FC = () => {
             Für die automatisierte Analyse von Coupons werden „AI Credits“ benötigt. Diese Credits können über In-App-Käufe im Apple App Store oder Google Play Store erworben werden.
           </Typography>
           <Typography paragraph>
-            <strong>Leistungserbringung:</strong> Mit dem Kauf von AI Credits und dem Hochladen eines Bildes zur KI-Analyse stimmt der Nutzer zu, dass die Vertragserfüllung (Bereitstellung der Credits bzw. Durchführung der Analyse) unmittelbar beginnt. Der Nutzer bestätigt seine Kenntnis davon, dass sein <Link component={RouterLink} to="/widerruf" sx={{ color: '#D0BCFF' }}>Widerrufsrecht</Link> mit Beginn der Vertragserfüllung vorzeitig erlischt.
+            <strong>Leistungserbringung und Widerruf:</strong> Vor dem Kauf stimmt der Nutzer in der App ausdrücklich zu, dass der Anbieter vor Ablauf der Widerrufsfrist mit der Vertragserfüllung beginnt, und bestätigt seine Kenntnis davon, dass sein <Link component={RouterLink} to="/widerruf" sx={{ color: '#D0BCFF' }}>Widerrufsrecht</Link> damit erlischt. Die Credits werden danach sofort gutgeschrieben.
+          </Typography>
+          <Typography paragraph>
+            <strong>Verbrauchte Credits</strong> werden nicht erstattet, soweit kein gesetzlicher Anspruch besteht. Die gesetzlichen Rechte bei Mängeln digitaler Produkte (§§ 327 ff. BGB) bleiben unberührt.
           </Typography>
 
           <Typography variant="h6" sx={{ color: 'white', mt: 2, mb: 1 }}>
@@ -139,25 +142,33 @@ const AGB: React.FC = () => {
           </Typography>
 
           <Typography variant="h6" sx={{ color: 'white', mt: 2, mb: 1 }}>
-            5. Löschung von Inhalten und des Kontos ohne Vorankündigung
+            5. Entfernen von Inhalten und Sperren von Konten
           </Typography>
           <Typography paragraph>
-            Der Anbieter behält sich das Recht vor, Inhalte bei Verstößen ohne Vorankündigung zu löschen. Ebenso kann der Anbieter Konten sperren oder löschen, wenn gegen die Nutzungsbedingungen verstoßen wird.
+            Der Anbieter kann Inhalte entfernen, die rechtswidrig sind oder gegen diese Nutzungsbedingungen verstoßen. Konten kann er bei schwerwiegenden oder wiederholten Verstößen sperren oder löschen.
+          </Typography>
+          <Typography paragraph>
+            Der Anbieter teilt dem betroffenen Nutzer die Maßnahme und ihre Gründe mit, soweit ihm eine Kontaktadresse vorliegt und keine gesetzlichen Gründe entgegenstehen. Der Nutzer kann der Maßnahme per E-Mail an die im Impressum genannte Adresse widersprechen. Der Anbieter prüft sie dann erneut.
           </Typography>
 
           <Typography variant="h6" sx={{ color: 'white', mt: 2, mb: 1 }}>
-            6. In-App-Käufe und Abonnements
+            6. In-App-Käufe
           </Typography>
           <Typography paragraph>
-            Sämtliche Zahlungen werden über die Zahlungssysteme von Apple oder Google abgewickelt. Es gelten ergänzend die Bedingungen der jeweiligen Store-Betreiber. Preise verstehen sich inklusive der geltenden Umsatzsteuer.
+            Sämtliche Zahlungen werden über die Zahlungssysteme von Apple oder Google abgewickelt. Es gelten ergänzend die Bedingungen des jeweiligen Stores. Dort ist auch angegeben, wer beim Kauf Vertragspartner ist. Preise verstehen sich inklusive der geltenden Umsatzsteuer. Abonnements gibt es nicht.
           </Typography>
 
           <Typography variant="h6" sx={{ color: 'white', mt: 2, mb: 1 }}>
-            7. Haftungsbeschränkung
+            7. Haftung
           </Typography>
           <Typography paragraph>
-            Der Anbieter übernimmt keine Gewähr für die Richtigkeit der durch die KI analysierten Daten. Ausgenommen hiervon ist Vorsatz und grobe Fahrlässigkeit auf Seiten des Anbieters. Der Nutzer ist verpflichtet, die erkannten Daten (z. B. Ablaufdatum) vor der Einlösung eines Coupons selbst zu prüfen. 
-Wir haften nicht für die Verfügbarkeit oder Akzeptanz der Coupons bei den jeweiligen Einzelhändlern.
+            Der Anbieter haftet unbeschränkt bei Vorsatz und grober Fahrlässigkeit, bei der Verletzung von Leben, Körper oder Gesundheit sowie nach dem Produkthaftungsgesetz.
+          </Typography>
+          <Typography paragraph>
+            Bei einfacher Fahrlässigkeit haftet der Anbieter im Übrigen nur, wenn er eine wesentliche Vertragspflicht verletzt. Das ist eine Pflicht, deren Erfüllung die ordnungsgemäße Durchführung des Vertrags überhaupt erst ermöglicht und auf deren Einhaltung der Nutzer regelmäßig vertrauen darf. In diesem Fall ist die Haftung auf den vertragstypischen, vorhersehbaren Schaden begrenzt. Darüber hinaus ist die Haftung bei einfacher Fahrlässigkeit ausgeschlossen.
+          </Typography>
+          <Typography paragraph>
+            Die KI kann Gutscheindaten falsch erkennen. Der Nutzer sollte erkannte Daten (z. B. das Ablaufdatum) deshalb vor der Einlösung selbst prüfen. Ob ein Händler einen Gutschein annimmt, entscheidet allein der Händler. Darauf hat der Anbieter keinen Einfluss.
           </Typography>
 
           <Typography variant="h6" sx={{ color: 'white', mt: 2, mb: 1 }}>
@@ -165,14 +176,14 @@ Wir haften nicht für die Verfügbarkeit oder Akzeptanz der Coupons bei den jewe
           </Typography>
           <Typography paragraph>
             Verbrauchern steht ein gesetzliches Widerrufsrecht zu. Details hierzu finden sich in der separaten <Link component={RouterLink} to="/widerruf" sx={{ color: '#D0BCFF' }}>Widerrufsbelehrung</Link>.
-            Hinweis: Das Widerrufsrecht für digitale Inhalte erlischt vorzeitig, wenn der Nutzer ausdrücklich zugestimmt hat, dass der Anbieter mit der Ausführung des Vertrages vor Ende der Widerrufsfrist beginnt und der Verbraucher Kenntnis darüber hat, dass er durch die Zustimmung mit Beginn der Lieferung des digitalen Inhalts sein Widerrufsrecht verliert.
+            Hinweis: Das Widerrufsrecht für digitale Inhalte erlischt vorzeitig, wenn der Nutzer ausdrücklich zugestimmt hat, dass der Anbieter mit der Ausführung des Vertrages vor Ende der Widerrufsfrist beginnt und der Verbraucher Kenntnis darüber hat, dass er durch die Zustimmung mit Beginn der Lieferung des digitalen Inhalts sein Widerrufsrecht verliert, und ihm der Vertrag bestätigt wurde (§ 356 Abs. 6 BGB).
           </Typography>
 
           <Typography variant="h6" sx={{ color: 'white', mt: 2, mb: 1 }}>
             9. Verfügbarkeit
           </Typography>
           <Typography paragraph>
-            Wir bemühen uns um eine möglichst unterbrechungsfreie Verfügbarkeit der App. Ausfallzeiten durch Wartung, Updates oder technische Probleme können jedoch nicht vollständig ausgeschlossen werden.
+            Wir bemühen uns um eine möglichst unterbrechungsfreie Verfügbarkeit der App. Ausfallzeiten durch Wartung, Updates oder technische Probleme können jedoch nicht vollständig ausgeschlossen werden. Gesetzlich geschuldete Aktualisierungen stellt der Anbieter bereit.
           </Typography>
 
           <Typography variant="h6" sx={{ color: 'white', mt: 2, mb: 1 }}>
@@ -186,14 +197,17 @@ Wir haften nicht für die Verfügbarkeit oder Akzeptanz der Coupons bei den jewe
             11. Streitbeilegung
           </Typography>
           <Typography paragraph>
-            Die EU-Kommission stellt eine Plattform zur Online-Streitbeilegung (OS) bereit: <Link href="https://ec.europa.eu/consumers/odr/" target="_blank" rel="noopener" sx={{ color: '#D0BCFF' }}>https://ec.europa.eu/consumers/odr/</Link>. Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.
+            Der Anbieter ist weder bereit noch verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.
           </Typography>
 
           <Typography variant="h6" sx={{ color: 'white', mt: 2, mb: 1 }}>
             12. Änderungen der Nutzungsbedingungen
           </Typography>
           <Typography paragraph>
-            Der Anbieter behält sich das Recht vor, diese Nutzungsbedingungen jederzeit zu ändern. Alle Änderungen werden in unserer App veröffentlicht, und wir empfehlen Ihnen, diese Nutzungsbedingungen regelmäßig auf Aktualisierungen zu überprüfen. Ihre fortgesetzte Nutzung des Dienstes nach Änderungen dieser Nutzungsbedingungen bedeutet Ihre Akzeptanz dieser Änderungen.
+            Der Anbieter informiert bestehende Nutzer mindestens 30 Tage vor dem Inkrafttreten in der App oder per E-Mail über Änderungen dieser Nutzungsbedingungen. Gegenüber bestehenden Nutzern werden Änderungen nur wirksam, wenn diese ausdrücklich zustimmen. Schweigen oder die bloße Weiternutzung gelten nicht als Zustimmung; ohne Zustimmung gilt die bisherige Fassung weiter.
+          </Typography>
+          <Typography paragraph>
+            Änderungen, die ausschließlich zugunsten der Nutzer wirken, gelten sofort.
           </Typography>
 
           <Typography variant="h6" sx={{ color: 'white', mt: 2, mb: 1 }}>
@@ -250,7 +264,7 @@ Wir haften nicht für die Verfügbarkeit oder Akzeptanz der Coupons bei den jewe
                         💎 AI & Credits
                     </Typography>
                     <Typography variant="body2" sx={{ color: 'text.secondary' }}>
-                        AI analysis costs credits (In-App Purchase). Used credits cannot be refunded.
+                        AI analysis costs credits (in-app purchase). Used credits are not refunded; your statutory rights in case of defects remain.
                     </Typography>
                 </Box>
                 <Box>
@@ -266,7 +280,7 @@ Wir haften nicht für die Verfügbarkeit oder Akzeptanz der Coupons bei den jewe
                         ⚠️ Liability Notice
                     </Typography>
                     <Typography variant="body2" sx={{ color: 'text.secondary' }}>
-                        The AI is smart but not perfect. Please verify detected data (e.g., expiration date) yourself before using a coupon. We do not guarantee accuracy.
+                        The AI is smart but not perfect. Please verify detected data (e.g., expiration date) yourself before using a coupon.
                     </Typography>
                 </Box>
             </Box>
@@ -298,7 +312,10 @@ Wir haften nicht für die Verfügbarkeit oder Akzeptanz der Coupons bei den jewe
             "AI Credits" are required for the automated analysis of coupons. These credits can be purchased via in-app purchases in the Apple App Store or Google Play Store.
           </Typography>
           <Typography paragraph>
-            <strong>Service Provision:</strong> By purchasing AI Credits and uploading an image for AI analysis, the user agrees that the contract performance (provision of credits or execution of the analysis) begins immediately. The user acknowledges that their <Link component={RouterLink} to="/widerruf" sx={{ color: '#D0BCFF' }}>right of withdrawal</Link> expires prematurely upon commencement of the contract performance.
+            <strong>Service Provision and Withdrawal:</strong> Before the purchase, the user expressly agrees in the app that the provider begins performing the contract before the withdrawal period expires, and confirms their knowledge that their <Link component={RouterLink} to="/widerruf" sx={{ color: '#D0BCFF' }}>right of withdrawal</Link> expires as a result. The credits are then added to the account immediately.
+          </Typography>
+          <Typography paragraph>
+            <strong>Used credits</strong> are not refunded unless there is a statutory claim. The statutory rights in case of defects of digital products (Sections 327 et seq. of the German Civil Code) remain unaffected.
           </Typography>
 
           <Typography variant="h6" sx={{ color: 'white', mt: 2, mb: 1 }}>
@@ -312,24 +329,33 @@ Wir haften nicht für die Verfügbarkeit oder Akzeptanz der Coupons bei den jewe
           </Typography>
 
           <Typography variant="h6" sx={{ color: 'white', mt: 2, mb: 1 }}>
-            5. Removal of Content and Accounts Without Notice
+            5. Removal of Content and Suspension of Accounts
           </Typography>
           <Typography paragraph>
-            The provider reserves the right to delete content without prior notice in case of violations. The provider may also suspend or delete accounts if the terms of use are violated.
+            The provider may remove content that is illegal or violates these terms of use. In the event of serious or repeated violations, the provider may suspend or delete accounts.
+          </Typography>
+          <Typography paragraph>
+            The provider informs the affected user of the measure and the reasons for it, provided that contact details are available and there are no legal reasons to the contrary. The user can object to the measure by e-mail to the address given in the legal notice. The provider will then review it again.
           </Typography>
 
           <Typography variant="h6" sx={{ color: 'white', mt: 2, mb: 1 }}>
-            6. In-App Purchases and Subscriptions
+            6. In-App Purchases
           </Typography>
           <Typography paragraph>
-            All payments are processed through Apple's or Google's payment systems. The terms and conditions of the respective store operators apply additionally. Prices include applicable VAT.
+            All payments are processed through Apple's or Google's payment systems. The terms of the respective store apply additionally. They also state who the contracting party is for the purchase. Prices include applicable VAT. There are no subscriptions.
           </Typography>
 
           <Typography variant="h6" sx={{ color: 'white', mt: 2, mb: 1 }}>
-            7. Limitation of Liability
+            7. Liability
           </Typography>
           <Typography paragraph>
-            The provider assumes no warranty for the accuracy of data analyzed by the AI, except in cases of intent or gross negligence on the part of the provider. The user must verify detected data (e.g., expiration date) themselves before redeeming a coupon. We are not liable for the availability or acceptance of coupons by the respective retailers.
+            The provider is liable without limitation for intent and gross negligence, for injury to life, body or health, and under the German Product Liability Act (Produkthaftungsgesetz).
+          </Typography>
+          <Typography paragraph>
+            In cases of simple negligence, the provider is otherwise only liable for the breach of an essential contractual obligation, meaning an obligation whose fulfilment makes the proper performance of the contract possible in the first place and on which the user may regularly rely. In that case, liability is limited to the foreseeable damage typical for this type of contract. Beyond that, liability for simple negligence is excluded.
+          </Typography>
+          <Typography paragraph>
+            The AI may misread coupon data. Users should therefore check detected data (e.g., the expiration date) themselves before redeeming a coupon. Whether a retailer accepts a coupon is decided solely by the retailer. The provider has no influence on this.
           </Typography>
 
           <Typography variant="h6" sx={{ color: 'white', mt: 2, mb: 1 }}>
@@ -337,14 +363,14 @@ Wir haften nicht für die Verfügbarkeit oder Akzeptanz der Coupons bei den jewe
           </Typography>
           <Typography paragraph>
             Consumers have a statutory right of withdrawal. Details can be found in the separate <Link component={RouterLink} to="/widerruf" sx={{ color: '#D0BCFF' }}>cancellation policy</Link>.
-            Note: The right of withdrawal for digital content expires prematurely if the user has expressly agreed that the provider begins the execution of the contract before the end of the withdrawal period and the consumer is aware that this will cause them to lose their right of withdrawal.
+            Note: The right of withdrawal for digital content expires prematurely if the user has expressly agreed that the provider begins the execution of the contract before the end of the withdrawal period and the consumer has confirmed their knowledge that this will cause them to lose their right of withdrawal, and the contract has been confirmed to them (Section 356 (6) of the German Civil Code).
           </Typography>
 
           <Typography variant="h6" sx={{ color: 'white', mt: 2, mb: 1 }}>
             9. Availability
           </Typography>
           <Typography paragraph>
-            We strive for the most uninterrupted availability of the app possible. However, downtime due to maintenance, updates, or technical issues cannot be completely ruled out.
+            We strive for the most uninterrupted availability of the app possible. However, downtime due to maintenance, updates, or technical issues cannot be completely ruled out. The provider supplies the updates required by law.
           </Typography>
 
           <Typography variant="h6" sx={{ color: 'white', mt: 2, mb: 1 }}>
@@ -358,14 +384,17 @@ Wir haften nicht für die Verfügbarkeit oder Akzeptanz der Coupons bei den jewe
             11. Dispute Resolution
           </Typography>
           <Typography paragraph>
-            The EU Commission provides a platform for online dispute resolution (ODR): <Link href="https://ec.europa.eu/consumers/odr/" target="_blank" rel="noopener" sx={{ color: '#D0BCFF' }}>https://ec.europa.eu/consumers/odr/</Link>. We are not willing or obliged to participate in dispute resolution proceedings before a consumer arbitration board.
+            The provider is neither willing nor obliged to participate in dispute resolution proceedings before a consumer arbitration board.
           </Typography>
 
           <Typography variant="h6" sx={{ color: 'white', mt: 2, mb: 1 }}>
             12. Changes to the Terms of Use
           </Typography>
           <Typography paragraph>
-            The provider reserves the right to change these terms of use at any time. All changes will be published in our app, and we recommend reviewing these terms regularly for updates. Continued use of the service after changes signifies acceptance of the updated terms.
+            The provider informs existing users of changes to these terms of use in the app or by e-mail at least 30 days before they take effect. For existing users, changes only take effect if they expressly agree. Silence or mere continued use does not constitute consent; without consent, the previous version continues to apply.
+          </Typography>
+          <Typography paragraph>
+            Changes that are exclusively to the benefit of users apply immediately.
           </Typography>
 
           <Typography variant="h6" sx={{ color: 'white', mt: 2, mb: 1 }}>
